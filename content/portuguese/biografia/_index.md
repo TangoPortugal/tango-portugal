@@ -9,7 +9,7 @@ description: >-
   das milongas mais antigas e ativas no cenário mundial. Alejandro encontra-se
   atualmente envolvido em investigação empírica sobre a Reconfiguração Artística
   Colaborativa da Dança do Tango aplicada ao Fado. Vive em Lisboa.
-image: /images/ale/image04.png
+image: /images/_MG_1071.JPG
 layout: about
 draft: false
 ---
