@@ -1,10 +1,10 @@
 ---
 title: "Tango Argentino em Lisboa"
 meta_title: "Tango Argentino em Lisboa | Alejandro Laguna – Milonga, Aulas e Tango & Fado"
-description: "Tango Argentino em Lisboa com Alejandro Laguna. Aulas de tango
-  para todos os níveis, Milonga d'A Barraca desde 1999 – a milonga mais antiga
-  de Portugal – e o projeto Tango & Fado. A referência do tango argentino em
-  Portugal."
+description: "Tango Argentino em Lisboa com Alejandro Laguna| PhD & Dancer| .
+  Aulas de tango para todos os níveis, Milonga d'A Barraca desde 1999 —a milonga
+  mais antiga de Portugal. Projeto Tango & Fado. A referência do tango argentino
+  em Portugal."
 image: /images/Alejandro Laguna. Tango in Lisbon. Milonga d'A Barraca_copy(1).jpg
 features:
   - title: Alejandro Laguna
