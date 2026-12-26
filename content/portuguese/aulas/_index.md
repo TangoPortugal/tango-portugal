@@ -2,14 +2,16 @@
 title: "Aulas de Tango Argentino"
 meta_title: "Aulas de Tango Social Argentino em Lisboa | Alejandro Laguna –
   Grupais e Particulares"
-description: "Aulas de Tango Social argentino em Lisboa com Ale Laguna (PhD &
-  Dancer). Aulas grupais ao Domingo, e aulas particulares para todos os níveis
-  durante a semana. Para aprender a dançar o tango com sabor a Buenos Aires."
+description: "Workshops de Tango Argentino em Lisboa com Ale Laguna, PhD &
+  Dancer. Workshops aos domingos às 19h15 para iniciantes e todos os níveis.
+  Milonga desde 1999."
 image: /images/La mejor.jpeg
 layout: about
 draft: false
 ---
 ### Professor: Ale Laguna e assistentes
+
+Ale Laguna | PhD & Dancer | Workshops de Tango Social Argentino em Lisboa. Todos os Domingos 19:15 | Nível Aberto e Principiantes. Ás 21h, e após o workshop abre a icônica Milonga d'A Barraca. Fundada em 1999 é a milonga mais antiga de Portugal com uma pista, bar e ambientação como se estivesses em Buenos Aires. Durante a noite poderás conhecer o Fado bailado na milonga, pratica que é desenvolvida na Barraca desde os seus começos há 27 anos.
 
 #### AULAS DE GRUPO
 
