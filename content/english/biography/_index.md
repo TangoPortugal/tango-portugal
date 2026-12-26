@@ -6,7 +6,7 @@ description: >-
   Arts, professional Tango dancer and instructor, musician with conservatory
   training, and organizer of one of the oldest and most active milongas in the
   world. He currently lives in Lisbon.
-image: /images/ale/image04.png
+image: /images/_MG_1071.JPG
 layout: about
 draft: false
 ---
