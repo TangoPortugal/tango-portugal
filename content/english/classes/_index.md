@@ -10,9 +10,9 @@ draft: false
 ---
 ## Social Tango Argentino
 
-#### Instructor: Ale Laguna and Assistants.  &#xA;&#xA;Ale Laguna | PhD & Dancer
+#### Instructor: Ale Laguna and Assistants.  &#xA;
 
-Argentine Social Tango Workshops in Lisbon every Sunday at 7:15 PM, for beginners and all levels.
+Ale Laguna| PhD and Dancer. Argentine Social Tango Workshops in Lisbon every Sunday at 7:15 PM, for beginners and all levels.
 
 At 9 PM, following the workshop, the iconic Milonga d'A Barraca opens its doors. Founded in 1999, it is Portugal's oldest milonga, with a dance floor, bar and atmosphere that will make you feel as though you were in Buenos Aires.
 
