@@ -2,13 +2,22 @@
 title: "Argentine Social Tango Classes"
 meta_title: "Argentine Tango Classes in Lisbon | Alejandro Laguna – Group &
   Private Lessons"
-description: "Learn Argentine Tango in Lisbon with Alejandro Laguna. Group
-  group classes on Sundays at Milonga d'A Barraca and private lessons for all
-  levels. Dance tango as it lives in Buenos Aires."
+description: "Argentine Tango classes in Lisbon with Ale Laguna, PhD & Dancer.
+  Sunday workshops at 7:15 PM for beginners and all levels. Milonga since 1999."
 image: /images/La mejor.jpeg
 layout: about
 draft: false
 ---
+## Workshops de Tango Argentino
+
+#### Instructor: Ale Laguna and Assistants  &#xA;&#xA;Ale Laguna | PhD & Dancer
+
+Argentine Social Tango Workshops in Lisbon every Sunday at 7:15 PM, for beginners and all levels.
+
+At 9 PM, following the workshop, the iconic Milonga d'A Barraca opens its doors. Founded in 1999, it is Portugal's oldest milonga, with a dance floor, bar and atmosphere that will make you feel as though you were in Buenos Aires.
+
+Throughout the evening, you can also discover Fado danced at the milonga, a practice that has been developed at A Barraca since its beginnings, 27 years ago.
+
 #### GROUP CLASSES
 
 **Sunday Workshops at 7:15 PM** | Beginner and Open Level | \
