@@ -5,7 +5,7 @@ meta_title: "Aulas de Tango Social Argentino em Lisboa | Alejandro Laguna –
 description: "Aulas de Tango Social argentino em Lisboa com Ale Laguna (PhD &
   Dancer). Aulas grupais ao Domingo, e aulas particulares para todos os níveis
   durante a semana. Para aprender a dançar o tango com sabor a Buenos Aires."
-image: /images/ale/image01.jpg
+image: /images/La mejor.jpeg
 layout: about
 draft: false
 ---
