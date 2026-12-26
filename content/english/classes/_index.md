@@ -8,7 +8,7 @@ image: /images/La mejor.jpeg
 layout: about
 draft: false
 ---
-## Workshops de Tango Argentino
+## Workshops. Social Tango Argentino
 
 #### Instructor: Ale Laguna and Assistants  &#xA;&#xA;Ale Laguna | PhD & Dancer
 
