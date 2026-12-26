@@ -8,7 +8,7 @@ description: "Tango Argentino em Lisboa com Alejandro Laguna| PhD & Dancer| .
 image: /images/Alejandro Laguna. Tango in Lisbon. Milonga d'A Barraca_copy(1).jpg
 features:
   - title: Alejandro Laguna
-    image: /images/ale/image05.jpg
+    image: /images/Alejandro Laguna. Tango in Lisbon. Milonga d'A Barraca_copy(1).jpg
     content: O Nome do Tango Social Argentino na Capital Portuguesa
     bulletpoints: []
     button:
