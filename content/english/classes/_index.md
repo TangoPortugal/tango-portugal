@@ -8,9 +8,9 @@ image: /images/La mejor.jpeg
 layout: about
 draft: false
 ---
-## Workshops. Social Tango Argentino
+## Social Tango Argentino
 
-#### Instructor: Ale Laguna and Assistants  &#xA;&#xA;Ale Laguna | PhD & Dancer
+#### Instructor: Ale Laguna and Assistants.  &#xA;&#xA;Ale Laguna | PhD & Dancer
 
 Argentine Social Tango Workshops in Lisbon every Sunday at 7:15 PM, for beginners and all levels.
 
