@@ -20,6 +20,8 @@ Aulas espontâneas e divertidas e com muito movimento, onde se respira o Tango e
 Para aprender o papel de quem conduz ou de quem segue, independentemente do género.\
 Duração: 90 minutos | Valor: 15 tangos.
 
+**Experiência completa (workshop + milonga): 19 €** (50% de desconto na entrada da milonga para participantes no workshop).
+
 #### AULAS PARTICULARES
 
 **Todos os níveis | Aulas de 60 minutos**\
