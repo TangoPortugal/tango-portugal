@@ -11,6 +11,7 @@ draft: false
 * **Where?** [Teatro Cinearte](https://maps.app.goo.gl/Fcac4HUNHcickdCb7) Bar, Largo de Santos, 2, 1200-808 Lisbon&#x20;
 * **Entry**: 8 tangos. Includes a raffle with a free entry and a bottle of sparkling wine.
 * Pre-milonga tango class at 7:15 PM
+* **Full Tango Experience (workshop + milonga): €19** (50% off milonga admission for workshop participants).
 * **Reservation?** milonga - aula&#x20;
   instagram @milongabarraca | [milongabarraca@gmail.com](mailto:milongabarraca@gmail.com)
 
