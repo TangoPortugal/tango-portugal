@@ -26,6 +26,8 @@ Spontaneous, fun and movement-filled classes, where you can experience the spiri
 Learn either the leading or following role, regardless of gender. \
 Duration: 90 minutes | Price: 15 tangos.
 
+**Full Tango Experience (workshop + milonga): €19** (50% off milonga admission for workshop participants).
+
 #### PRIVATE LESSONS
 
 **All levels | 60-minute lessons**
